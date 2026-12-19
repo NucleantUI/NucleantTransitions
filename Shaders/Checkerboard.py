@@ -2,7 +2,7 @@
 light ones.
 
 `cells` squares along the shorter side."""
-from pyshader import *
+from pyspirv import *
 from common import aspect
 
 

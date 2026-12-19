@@ -1,6 +1,6 @@
 """Repeatable randomness for the transitions: the same point always gives
 the same value, so a view dissolves the same way every time."""
-from pyshader import *
+from pyspirv import *
 
 
 def hash21(p: float2) -> float:

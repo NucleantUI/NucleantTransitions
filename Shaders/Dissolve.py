@@ -2,7 +2,7 @@
 
 `progress` is 0 with nothing shown and 1 with all of it; `edge_color` is the
 glow, and its alpha how strongly it shows."""
-from pyshader import *
+from pyspirv import *
 from noise import fbm
 
 WIDTH = 0.08

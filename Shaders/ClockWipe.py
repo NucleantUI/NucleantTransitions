@@ -2,7 +2,7 @@
 
 `start` is where the hand starts, radians clockwise from trailing as the
 screen is seen."""
-from pyshader import *
+from pyspirv import *
 from common import aspect
 
 

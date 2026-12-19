@@ -3,7 +3,7 @@ channels pulled apart, settling as it comes in.
 
 `progress` is 0 with nothing shown and 1 with all of it; `strength` is how
 far a slice can jump at the start, as a fraction of the width."""
-from pyshader import *
+from pyspirv import *
 from noise import hash21
 
 

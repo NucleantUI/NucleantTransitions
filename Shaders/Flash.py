@@ -1,5 +1,5 @@
 """A flash of `color` that fades to show the view."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, progress: float, color: float4) -> float4:

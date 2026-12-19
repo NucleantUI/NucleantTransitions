@@ -1,5 +1,5 @@
 """The view dripping down into place, column by column."""
-from pyshader import *
+from pyspirv import *
 from noise import value_noise
 
 

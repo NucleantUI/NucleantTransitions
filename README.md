@@ -1,7 +1,7 @@
 # NucleantTransitions
 
 Transitions for [NucleantUI](https://github.com/NucleantUI/NucleantUI) drawn
-by shaders. Each one runs a [PyShader](https://github.com/NucleantUI/PyShader)
+by shaders. Each one runs a [PySpirv](https://github.com/NucleantUI/PySpirv)
 effect over the view as it arrives or leaves. The effect reads the view's
 pixels with `layer(uv)`, and the change that inserts or removes the view
 animates the effect's progress.
@@ -107,5 +107,5 @@ go back to see it played in reverse.
 
 ## Requirements
 
-The shaders are compiled to SPIR-V by PyShader's build plugin as the library
-builds, as `pyshader.toml` lists them.
+The shaders are compiled to SPIR-V by PySpirv's build plugin as the library
+builds, as `pyspirv.toml` lists them.

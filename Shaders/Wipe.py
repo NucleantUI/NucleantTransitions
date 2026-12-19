@@ -2,7 +2,7 @@
 
 `angle` is the direction the edge travels, radians, clockwise from
 trailing as the screen is seen; `feather` the edge's width, 0...1."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, progress: float, angle: float, feather: float) -> float4:

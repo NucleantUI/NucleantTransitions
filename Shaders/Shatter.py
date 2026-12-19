@@ -2,7 +2,7 @@
 own time.
 
 `cells` shards along the shorter side, roughly."""
-from pyshader import *
+from pyspirv import *
 from common import aspect, inside
 from noise import hash21, voronoi_seed
 

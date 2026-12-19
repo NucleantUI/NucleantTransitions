@@ -3,7 +3,7 @@ together.
 
 `strength` is how far they spread at the start, as a fraction of the
 view's size."""
-from pyshader import *
+from pyspirv import *
 from common import inside
 
 

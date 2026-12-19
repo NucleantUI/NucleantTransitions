@@ -2,7 +2,7 @@
 
 `progress` is 0 with nothing shown and 1 with all of it; `turns` is how far
 the middle is wound at the start, in whole turns."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, resolution: float2, progress: float, turns: float) -> float4:

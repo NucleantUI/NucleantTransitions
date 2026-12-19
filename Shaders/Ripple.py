@@ -3,7 +3,7 @@ shown inside it and rippling just behind its rim.
 
 `progress` is 0 with nothing shown and 1 with all of it; `center` is a unit
 point, y down, as a `UnitPoint` is."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, resolution: float2, progress: float, center: float2) -> float4:

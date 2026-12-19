@@ -1,7 +1,7 @@
 """The view folded into a turning kaleidoscope that opens out into it.
 
 `segments` mirrored wedges round the centre."""
-from pyshader import *
+from pyspirv import *
 from common import aspect
 
 

@@ -1,6 +1,6 @@
 """The view developing like a photograph: dark and grey first, its colour
 and light coming up."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, progress: float) -> float4:

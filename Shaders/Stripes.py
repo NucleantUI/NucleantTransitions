@@ -1,7 +1,7 @@
 """Strips of the view sliding in from alternate sides, one after another.
 
 `count` strips, level ones."""
-from pyshader import *
+from pyspirv import *
 from common import inside
 
 
