@@ -1,7 +1,7 @@
 """The view sliding in from an edge, smeared along the way it moves.
 
 `direction` is the way it travels, y down."""
-from pyshader import *
+from pyspirv import *
 from common import inside
 
 

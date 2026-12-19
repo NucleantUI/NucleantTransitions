@@ -1,5 +1,5 @@
 """The view rushing in from far off, streaked towards `center`."""
-from pyshader import *
+from pyspirv import *
 from common import unit_to_uv, inside
 
 

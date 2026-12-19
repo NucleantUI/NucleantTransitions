@@ -1,18 +1,18 @@
-// swift-tools-version: 6.2
+// swift-tools-version: 6.3
 
 import Foundation
 import PackageDescription
 
-// Transitions drawn by shaders: each runs a PyShader effect over the view
+// Transitions drawn by shaders: each runs a PySpirv effect over the view
 // arriving or leaving, its progress animated by the change that inserted or
-// removed it. The shaders are `Shaders/*.py`, compiled to SPIR-V by PyShader's
-// build plugin as the library builds (`pyshader.toml`).
+// removed it. The shaders are `Shaders/*.py`, compiled to SPIR-V by PySpirv's
+// build plugin as the library builds (`pyspirv.toml`).
 //
 // A WebAssembly build (WASM_BUILD=1) cannot build the plugin's compiler: it
 // leaves out SpirvTools' macOS library, which the compiler needs on the host.
 // There the shaders are compiled beforehand into
 // Sources/NucleantTransitions/Compiled — `swift package
-// --allow-writing-to-package-directory pyshader-compile`, as
+// --allow-writing-to-package-directory pyspirv-compile`, as
 // Scripts/build-docs.sh does — and taken as resources instead.
 let isWasm = ProcessInfo.processInfo.environment["WASM_BUILD"] == "1"
 let hasCompiled = FileManager.default.fileExists(
@@ -39,7 +39,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/NucleantUI/NucleantUI.git", .upToNextMinor(from: "0.2.0")),
     ] + (isWasm ? [] : [
-        .package(url: "https://github.com/NucleantUI/PyShader.git", .upToNextMinor(from: "0.0.6")),
+        .package(url: "https://github.com/NucleantUI/PySpirv.git", .upToNextMinor(from: "0.0.1")),
     ]),
     targets: [
         .target(
@@ -49,7 +49,7 @@ let package = Package(
             ],
             exclude: !isWasm && hasCompiled ? ["Compiled"] : [],
             resources: isWasm ? [.process("Compiled")] : [],
-            plugins: isWasm ? [] : [.plugin(name: "PyShaderBuildPlugin", package: "PyShader")]
+            plugins: isWasm ? [] : [.plugin(name: "PySpirvBuildPlugin", package: "PySpirv")]
         ),
         .target(
             name: "NucleantNaviTransitions",

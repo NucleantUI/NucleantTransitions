@@ -1,5 +1,5 @@
 """A circle opening from `center` until it covers the view."""
-from pyshader import *
+from pyspirv import *
 from common import unit_to_uv, aspect, reach
 
 

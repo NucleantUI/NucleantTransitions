@@ -1,6 +1,6 @@
 """What the transitions share: unit points as NucleantUI spells them, the
 view's own aspect, and whether a point is on the view at all."""
-from pyshader import *
+from pyspirv import *
 
 
 def unit_to_uv(point: float2) -> float2:

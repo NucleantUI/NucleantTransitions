@@ -1,4 +1,4 @@
-# The transitions' shaders, compiled to SPIR-V by PyShader's build plugin as
+# The transitions' shaders, compiled to SPIR-V by PySpirv's build plugin as
 # the library builds. Each is an effect over the view arriving or leaving:
 # it reads the view with layer(uv), stored top-down as NucleantUI hands it,
 # and takes `progress` first — 0 with nothing shown, 1 with all of it — then
@@ -7,7 +7,7 @@
 # The build plugin compiles them on every build (it uses only the file name of
 # `output`). For a WebAssembly build, which cannot build the plugin, they are
 # compiled beforehand into `output` with
-# `swift package --allow-writing-to-package-directory pyshader-compile`,
+# `swift package --allow-writing-to-package-directory pyspirv-compile`,
 # as Scripts/build-docs.sh does.
 
 [Ripple]

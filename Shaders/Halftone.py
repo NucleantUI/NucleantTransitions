@@ -1,7 +1,7 @@
 """Halftone dots swelling until they merge into the view.
 
 `size` is the dot pitch, in pixels."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, resolution: float2, progress: float, size: float) -> float4:

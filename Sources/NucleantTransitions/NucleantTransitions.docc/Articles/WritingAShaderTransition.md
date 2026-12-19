@@ -1,6 +1,6 @@
 # Writing a shader transition
 
-Make a transition of your own from a PyShader shader.
+Make a transition of your own from a PySpirv shader.
 
 ## Overview
 
@@ -11,12 +11,12 @@ same way, in your own package.
 
 ### Write the shader
 
-A transition's shader is a PyShader compute effect. It reads the view with
+A transition's shader is a PySpirv compute effect. It reads the view with
 `layer(uv)` and takes `progress` as an argument: 0 with nothing of the view
 shown, 1 with all of it. This one wipes the view in from the bottom:
 
 ```py
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, progress: float) -> float4:
@@ -31,7 +31,7 @@ shader needs it.
 
 ### Compile it with the package
 
-List the shader in a `pyshader.toml` at the root of your package, with the
+List the shader in a `pyspirv.toml` at the root of your package, with the
 arguments it takes in the order you will pass them:
 
 ```toml
@@ -42,13 +42,13 @@ content-top-down = true
 arguments = ["progress:float"]
 ```
 
-and apply PyShader's build plugin to the target:
+and apply PySpirv's build plugin to the target:
 
 ```swift
 .target(
     name: "MyTransitions",
     dependencies: [.product(name: "NucleantUI", package: "NucleantUI")],
-    plugins: [.plugin(name: "PyShaderBuildPlugin", package: "PyShader")]
+    plugins: [.plugin(name: "PySpirvBuildPlugin", package: "PySpirv")]
 )
 ```
 

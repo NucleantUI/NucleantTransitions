@@ -20,7 +20,7 @@ struct ShaderTransitionEffect: ViewModifier, Animatable {
     /// 0: nothing of the view shown. 1: all of it, as it is.
     var progress: Double
 
-    /// The shader's own arguments, in the order `pyshader.toml` declares
+    /// The shader's own arguments, in the order `pyspirv.toml` declares
     /// them after `progress`.
     let arguments: [ShaderArgument]
 

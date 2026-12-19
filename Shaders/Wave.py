@@ -2,7 +2,7 @@
 
 `amplitude` is how far the waves push the view at the start, as a fraction
 of its size."""
-from pyshader import *
+from pyspirv import *
 from common import inside
 
 

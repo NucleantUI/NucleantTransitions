@@ -1,7 +1,7 @@
 """The view coming into focus.
 
 `radius` is how blurred it starts, in pixels."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, resolution: float2, progress: float, radius: float) -> float4:

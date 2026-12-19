@@ -1,6 +1,6 @@
 """An old television switching on: a bright line opens across, then out to
 the whole picture, which settles from glare."""
-from pyshader import *
+from pyspirv import *
 from common import inside
 
 

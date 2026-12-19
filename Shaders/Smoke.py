@@ -1,5 +1,5 @@
 """The view gathering out of drifting smoke."""
-from pyshader import *
+from pyspirv import *
 from common import aspect
 from noise import fbm
 

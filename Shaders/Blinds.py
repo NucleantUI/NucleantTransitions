@@ -1,7 +1,7 @@
 """Slats opening together, like a blind tilted open.
 
 `count` slats; `vertical` 1 for upright slats, 0 for level ones."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, progress: float, count: float, vertical: float) -> float4:

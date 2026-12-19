@@ -1,7 +1,7 @@
 """Square tiles fading in one by one, in no order.
 
 `cells` tiles along the shorter side."""
-from pyshader import *
+from pyspirv import *
 from common import aspect
 from noise import hash21
 

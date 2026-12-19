@@ -2,7 +2,7 @@
 middle.
 
 `vertical` 1 for halves meeting top and bottom, 0 for left and right."""
-from pyshader import *
+from pyspirv import *
 
 
 def main(uv: float2, progress: float, vertical: float) -> float4:

@@ -64,7 +64,7 @@ struct PhaseTests {
 struct LoadingTests {
 
     /// Each transition's shader loads under the name its section has in
-    /// `pyshader.toml` — a missing one stops the app.
+    /// `pyspirv.toml` — a missing one stops the app.
     @Test func shadersLoadByName() {
         let shaders: [(TransitionShader, String)] = [
             (.ripple, "Ripple"), (.wipe, "Wipe"), (.clockWipe, "ClockWipe"), (.motionBlur, "MotionBlur"),

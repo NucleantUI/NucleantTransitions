@@ -2,7 +2,7 @@
 //  TransitionShader.swift
 //  NucleantTransitions
 //
-//  The package's shaders, as the SPIR-V PyShader's build plugin compiled
+//  The package's shaders, as the SPIR-V PySpirv's build plugin compiled
 //  `Shaders/<name>.py` to, read once from the library's bundle.
 //
 
@@ -15,7 +15,7 @@ import NucleantUI
 package final class TransitionShader {
 
     /// The `Shaders/<name>.py` it was compiled from, and the section of
-    /// `pyshader.toml` that lists it.
+    /// `pyspirv.toml` that lists it.
     let name: String
 
     /// The module, ready for `.shader(_:arguments:)`. None of them reads
@@ -27,7 +27,7 @@ package final class TransitionShader {
         guard let url = Self.bundle.url(forResource: name, withExtension: "spv"),
               let data = try? Data(contentsOf: url)
         else {
-            fatalError("NucleantTransitions: \(name).spv is not among the library's resources — is it in pyshader.toml?")
+            fatalError("NucleantTransitions: \(name).spv is not among the library's resources — is it in pyspirv.toml?")
         }
         self.name = name
         let words = data.withUnsafeBytes { Array($0.bindMemory(to: UInt32.self)) }

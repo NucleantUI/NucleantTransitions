@@ -27,7 +27,7 @@ targets: [
 ]
 ```
 
-The shaders are PyShader files, compiled to SPIR-V by PyShader's build
+The shaders are PySpirv files, compiled to SPIR-V by PySpirv's build
 plugin while the package builds. There is nothing to set up: the plugin
 builds its compiler from source as part of the same build.
 

@@ -1,6 +1,6 @@
 """Ink spreading from `center` with a ragged, soaking edge until it covers
 the view."""
-from pyshader import *
+from pyspirv import *
 from common import unit_to_uv, aspect, reach
 from noise import fbm
 

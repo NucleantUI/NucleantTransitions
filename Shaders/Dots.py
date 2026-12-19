@@ -1,7 +1,7 @@
 """A grid of dots swelling outward from `center` until they cover the view.
 
 `size` is the dot pitch, in pixels."""
-from pyshader import *
+from pyspirv import *
 from common import unit_to_uv
 
 
